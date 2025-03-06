@@ -20,5 +20,6 @@ https://youtu.be/lAGHCEffjzw
 2. In Docker Desktop, click the created image and push to docker hub.
 
 ![image](https://github.com/user-attachments/assets/9fa743d9-0030-41b1-8a81-eb1175d152be)
+
 3. In puTTy or another shell, access your EC2 instance, do docker pull and docker run to launch the container.
 
