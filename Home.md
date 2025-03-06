@@ -14,11 +14,11 @@ To publish the URL to the public, an elastic IP address may be used. AWS will pr
 https://youtu.be/lAGHCEffjzw
 
 ![image](https://github.com/user-attachments/assets/1b16b75c-ff36-4578-8291-295d1fdfb98d)
-Run docker build in the root folder of your project. You will need a dockerfile.
+1. Run docker build in the root folder of your project. You will need a dockerfile.
 
 ![image](https://github.com/user-attachments/assets/56cfb16c-e9f4-4531-8223-10f24e7dd58a)
-In Docker Desktop, click the created image and push to docker hub.
+2. In Docker Desktop, click the created image and push to docker hub.
 
 ![image](https://github.com/user-attachments/assets/9fa743d9-0030-41b1-8a81-eb1175d152be)
-In puTTy or another way to access your EC2 instance, do docker pull and docker run to launch the container.
+3. In puTTy or another shell, access your EC2 instance, do docker pull and docker run to launch the container.
 
