@@ -23,3 +23,6 @@ https://youtu.be/lAGHCEffjzw
 
 3. In puTTy or another shell, access your EC2 instance, do docker pull and docker run to launch the container.
 
+![image](https://github.com/user-attachments/assets/cdf5d636-1163-48a0-990e-1f6720a7c9a0)
+
+
