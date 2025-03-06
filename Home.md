@@ -1,9 +1,15 @@
 Welcome to the Project_1_part2 wiki!
- • GIthub Wiki make sure that you have the following pages keep names shown
- ◦ Special Issues= turn in a pdf answering the special issue 1 and special issue 2
- ◦ YouTube Link = link to YouTube video
- ◦ Docker Creation = document with screenshots showing youir docker creation and deployment. If you used DockerHub
- or other resources AWC ECR, ECS explain that and show screenshots of the AWS related consoles.
+
+Special Issue 1: How to freeze instance
+To preserve data, you can create an AMI from your EC2 instance.
+In the instance summary of your EC2, go to actions->images and templates->create image
+You can then create a snapshot and export that to S3.
+Finally, you can import the AMI back as an image when needed.
+There are costs associated for keeping EBS snapshots and storing in S3.
+
+Special Issue 2: Instance IP address
+To publish the URL to the public, an elastic IP address may be used. AWS will provide one elastic IP for free.
+
 
 https://youtu.be/lAGHCEffjzw
 
