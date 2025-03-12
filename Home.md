@@ -10,6 +10,7 @@ There are costs associated for keeping EBS snapshots and storing in S3.
 Special Issue 2: Instance IP address
 To publish the URL to the public, an elastic IP address may be used. AWS will provide one elastic IP for free.
 
+Link to Website: [54.204.118.0](http://54.204.118.0)
 
 https://youtu.be/lAGHCEffjzw
 
